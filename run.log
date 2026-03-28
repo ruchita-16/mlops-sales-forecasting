@@ -1,0 +1,42 @@
+2026-03-28 14:22:24,418 - INFO - Job started
+2026-03-28 14:22:24,432 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 14:44:50,523 - INFO - Job started
+2026-03-28 14:44:50,524 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 14:44:50,537 - ERROR - Input file not found
+2026-03-28 14:44:50,539 - INFO - Job finished
+2026-03-28 14:47:25,209 - INFO - Job started
+2026-03-28 14:47:25,210 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 14:47:25,325 - ERROR - Missing required column: close
+2026-03-28 14:47:25,328 - INFO - Job finished
+2026-03-28 19:07:17,069 - INFO - Job started
+2026-03-28 19:07:17,078 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 19:07:20,108 - ERROR - Missing required column: close
+2026-03-28 19:07:20,111 - INFO - Job finished
+2026-03-28 19:10:23,460 - INFO - Job started
+2026-03-28 19:10:23,461 - ERROR - name 'load_config' is not defined
+2026-03-28 19:10:23,467 - INFO - Job finished
+2026-03-28 19:14:14,446 - INFO - Job started
+2026-03-28 19:14:14,450 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 19:14:14,511 - ERROR - Missing required column: close
+2026-03-28 19:14:14,516 - INFO - Job finished
+2026-03-28 19:16:40,571 - INFO - Job started
+2026-03-28 19:16:40,572 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 19:16:40,616 - ERROR - Missing required column: close
+2026-03-28 19:16:40,619 - INFO - Job finished
+2026-03-28 19:20:28,820 - INFO - Job started
+2026-03-28 19:20:28,821 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 19:20:28,843 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-03-28 19:20:28,845 - INFO - Job finished
+2026-03-28 19:23:04,460 - INFO - Job started
+2026-03-28 19:23:04,461 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 19:23:04,499 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-03-28 19:23:04,501 - INFO - Job finished
+2026-03-28 19:24:31,953 - INFO - Job started
+2026-03-28 19:24:31,954 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 19:24:32,017 - ERROR - Missing required column: close. Found columns: ['2024-01-01 00:00:00', '44910.83', '45085.78', '44910.83', '45024.68', '3.640837', '163927.55']
+2026-03-28 19:24:32,023 - INFO - Job finished
+2026-03-28 19:27:04,910 - INFO - Job started
+2026-03-28 19:27:04,912 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 19:27:05,033 - INFO - Rows loaded: 10000
+2026-03-28 19:27:05,079 - INFO - Metrics: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': np.float64(0.4991), 'latency_ms': 166, 'seed': 42, 'status': 'success'}
+2026-03-28 19:27:05,082 - INFO - Job finished
